@@ -101,7 +101,7 @@ AVRLA_noloader.programmer.default=pkobn_updi
 AVRSD_noloader.programmer.default=pkobn_updi
 CNANO.programmer.default=pkobn_updi
 
-
+AVRDB.bootloader.WDTCFG=0x00
 AVRDB.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDB.bootloader.OSCCFG=0x00
 AVRDB.bootloader.PINCFG=0x00
@@ -422,6 +422,7 @@ AVRDB.menu.95_bootloader.UART3_B0_LB3_SB2_Curiosity.bootloader.file=hex/boot_avr
 AVRDB.menu.95_bootloader.UART3_B0_LB3_SB2_Curiosity.build.console_select=-DSerial=Serial3A -DLED_BUILTIN=PIN_PB3 -DSW_BUILTIN=PIN_PB2
 
 
+AVRDA.bootloader.WDTCFG=0x00
 AVRDA.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDA.bootloader.OSCCFG=0x00
 AVRDA.bootloader.PINCFG=0x00
@@ -838,6 +839,7 @@ AVRDA.menu.95_bootloader.UART1_C0_LC6_SC7_Curiosity.bootloader.file=hex/boot_avr
 AVRDA.menu.95_bootloader.UART1_C0_LC6_SC7_Curiosity.build.console_select=-DSerial=Serial1A -DLED_BUILTIN=PIN_PC6 -DSW_BUILTIN=PIN_PC7
 
 
+AVRDD.bootloader.WDTCFG=0x00
 AVRDD.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDD.bootloader.OSCCFG=0x00
 AVRDD.bootloader.PINCFG=0x00
@@ -1178,6 +1180,7 @@ AVRDD.menu.95_bootloader.UART0_D4_LF5_SF6_Curiosity.bootloader.file=hex/boot_avr
 AVRDD.menu.95_bootloader.UART0_D4_LF5_SF6_Curiosity.build.console_select=-DSerial=Serial0D -DLED_BUILTIN=PIN_PF5 -DSW_BUILTIN=PIN_PF6
 
 
+AVRDU.bootloader.WDTCFG=0x00
 AVRDU.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDU.bootloader.OSCCFG=0x00
 AVRDU.bootloader.PINCFG=0x00
@@ -1510,6 +1513,7 @@ AVRDU.menu.95_bootloader.UART1_D6_LF2_SF6_Curiosity.bootloader.file=hex/boot_avr
 AVRDU.menu.95_bootloader.UART1_D6_LF2_SF6_Curiosity.build.console_select=-DSerial=Serial1C -DLED_BUILTIN=PIN_PF2 -DSW_BUILTIN=PIN_PF6
 
 
+AVREA.bootloader.WDTCFG=0x00
 AVREA.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVREA.bootloader.OSCCFG=0x00
 AVREA.bootloader.PINCFG=0x00
@@ -1782,6 +1786,7 @@ AVREA.menu.95_bootloader.UART1_C0_LB3_SC2_Curiosity.bootloader.file=hex/boot_avr
 AVREA.menu.95_bootloader.UART1_C0_LB3_SC2_Curiosity.build.console_select=-DSerial=Serial1A -DLED_BUILTIN=PIN_PB3 -DSW_BUILTIN=PIN_PB2
 
 
+AVREB.bootloader.WDTCFG=0x00
 AVREB.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVREB.bootloader.OSCCFG=0x00
 AVREB.bootloader.PINCFG=0xFF
@@ -2058,6 +2063,7 @@ AVREB.menu.95_bootloader.UART0_C1_LF5_SF6_Curiosity.bootloader.file=hex/boot_avr
 AVREB.menu.95_bootloader.UART0_C1_LF5_SF6_Curiosity.build.console_select=-DSerial=Serial0E -DLED_BUILTIN=PIN_PF5 -DSW_BUILTIN=PIN_PF6
 
 
+AVRLA.bootloader.WDTCFG=0x00
 AVRLA.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRLA.bootloader.OSCCFG=0x00
 AVRLA.bootloader.HWMONCFG=0x00
@@ -2310,6 +2316,7 @@ AVRLA.menu.95_bootloader.UART0_C1_LF5_SC0_Curiosity.bootloader.file=hex/boot_avr
 AVRLA.menu.95_bootloader.UART0_C1_LF5_SC0_Curiosity.build.console_select=-DSerial=Serial0E -DLED_BUILTIN=PIN_PF5 -DSW_BUILTIN=PIN_PC0
 
 
+AVRSD.bootloader.WDTCFG=0x00
 AVRSD.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRSD.bootloader.OSCCFG=0x00
 AVRSD.bootloader.PINCFG=0x00
@@ -2541,6 +2548,7 @@ AVRSD.menu.95_bootloader.UART0_D4_LD2_SF2_Curiosity.bootloader.file=hex/boot_avr
 AVRSD.menu.95_bootloader.UART0_D4_LD2_SF2_Curiosity.build.console_select=-DSerial=Serial0D -DLED_BUILTIN=PIN_PD2 -DSW_BUILTIN=PIN_PF2
 
 
+AVRDU_usbloader.bootloader.WDTCFG=0x00
 AVRDU_usbloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDU_usbloader.bootloader.OSCCFG=0x00
 AVRDU_usbloader.bootloader.PINCFG=0x00
@@ -2855,9 +2863,17 @@ AVRDU_usbloader.menu.96_usbbootloader.euboot_LA7_SF6=USB0 +UART0(PA0:1) LED=PA7 
 AVRDU_usbloader.menu.96_usbbootloader.euboot_LA7_SF6.bootloader.file=hex/euboot_LA7_SF6.hex
 AVRDU_usbloader.menu.96_usbbootloader.euboot_LA7_SF6.build.console_select=-DSerial=SerialUSB -DSerialDBG=Serial0A -DLED_BUILTIN=PIN_PA7 -DSW_BUILTIN=PIN_PF6
 
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SF6=USB0 +UART1(PD6:7) LED=PD3 SW=PF6
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SF6.bootloader.file=hex/euboot_LD3_SF6.hex
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SF6.build.console_select=-DSerial=SerialUSB -DSerialDBG=Serial1C -DLED_BUILTIN=PIN_PD3 -DSW_BUILTIN=PIN_PF6
+
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SA5=USB0 +UART1(PD6:7) LED=PD3 SW=PA5
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SA5.bootloader.file=hex/euboot_LD3_SA5.hex
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LD3_SA5.build.console_select=-DSerial=SerialUSB -DSerialDBG=Serial1C -DLED_BUILTIN=PIN_PD3 -DSW_BUILTIN=PIN_PA5
+
 AVRDU_usbloader.menu.96_usbbootloader.separator1=-
 
-AVRDU_usbloader.menu.96_usbbootloader.euboot_LC3_SF6=USB0 +UART1(PD4:5) LED=PC3 SW=PF6 (14pin)
+AVRDU_usbloader.menu.96_usbbootloader.euboot_LC3_SF6=USB0 +UART0(PD4:5) LED=PC3 SW=PF6 (14pin)
 AVRDU_usbloader.menu.96_usbbootloader.euboot_LC3_SF6.bootloader.file=hex/euboot_LC3_SF6.hex
 AVRDU_usbloader.menu.96_usbbootloader.euboot_LC3_SF6.build.console_select=-DSerial=SerialUSB -DSerialDBG=Serial0D -DLED_BUILTIN=PIN_PC3 -DSW_BUILTIN=PIN_PF6
 
@@ -2868,6 +2884,7 @@ AVRDU_usbloader.menu.96_usbbootloader.euboot_LF2_SF6_Curiosity.bootloader.file=h
 AVRDU_usbloader.menu.96_usbbootloader.euboot_LF2_SF6_Curiosity.build.console_select=-DSerial=SerialUSB -DSerialDBG=Serial1C -DLED_BUILTIN=PIN_PF2 -DSW_BUILTIN=PIN_PF6
 
 
+AVRDB_noloader.bootloader.WDTCFG=0x00
 AVRDB_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDB_noloader.bootloader.OSCCFG=0x00
 AVRDB_noloader.bootloader.PINCFG=0x00
@@ -3197,6 +3214,7 @@ AVRDB_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVRDB_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVRDA_noloader.bootloader.WDTCFG=0x00
 AVRDA_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDA_noloader.bootloader.OSCCFG=0x00
 AVRDA_noloader.bootloader.PINCFG=0x00
@@ -3616,6 +3634,7 @@ AVRDA_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVRDA_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVRDD_noloader.bootloader.WDTCFG=0x00
 AVRDD_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDD_noloader.bootloader.OSCCFG=0x00
 AVRDD_noloader.bootloader.PINCFG=0x00
@@ -3959,6 +3978,7 @@ AVRDD_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVRDD_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVRDU_noloader.bootloader.WDTCFG=0x00
 AVRDU_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRDU_noloader.bootloader.OSCCFG=0x00
 AVRDU_noloader.bootloader.PINCFG=0x00
@@ -4290,6 +4310,7 @@ AVRDU_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVRDU_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVREA_noloader.bootloader.WDTCFG=0x00
 AVREA_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVREA_noloader.bootloader.OSCCFG=0x00
 AVREA_noloader.bootloader.PINCFG=0x00
@@ -4570,6 +4591,7 @@ AVREA_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVREA_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVREB_noloader.bootloader.WDTCFG=0x00
 AVREB_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVREB_noloader.bootloader.OSCCFG=0x00
 AVREB_noloader.bootloader.PINCFG=0xFF
@@ -4849,6 +4871,7 @@ AVREB_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVREB_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVRLA_noloader.bootloader.WDTCFG=0x00
 AVRLA_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRLA_noloader.bootloader.OSCCFG=0x00
 AVRLA_noloader.bootloader.PINCFG=0b000000{bootloader.updi_bit}{bootloader.reset_bit}
@@ -5096,6 +5119,7 @@ AVRLA_noloader.menu.90_console_baud.2400bps.build.console_baud=-DCONSOLE_BAUD=24
 AVRLA_noloader.menu.90_console_baud.2400bps=2400 bps (for ULP)
 
 
+AVRSD_noloader.bootloader.WDTCFG=0x00
 AVRSD_noloader.bootloader.BODCFG=0b{bootloader.bod_lvl}{bootloader.bod_sample}{bootloader.bod_mode}00
 AVRSD_noloader.bootloader.OSCCFG=0x00
 AVRSD_noloader.bootloader.PINCFG=0x00

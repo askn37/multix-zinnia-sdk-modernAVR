@@ -1,5 +1,5 @@
 name=MultiX Zinnia Product SDK [modernAVR]
-version=0.4.12
+version=0.4.13
 
 archive_file_path={build.path}/{archive_file}
 bootloader.tool=avrdude
@@ -115,15 +115,14 @@ tools.avrdude.bootloader.eeprom=-U "eeprom:w:{build.path}/{build.project_name}.e
 tools.avrdude.bootloader.bootrow=-U "bootrow:w:{build.path}/{build.project_name}.brow:i"
 tools.avrdude.bootloader.userrow=-U "userrow:w:{build.path}/{build.project_name}.urow:i"
 tools.avrdude.bootloader.fusefile=-U "fuses:w:{build.path}/{build.project_name}.fuse:i"
-tools.avrdude.bootloader.reset_bit=1
-tools.avrdude.bootloader.WDTCFG=0x00
+# tools.avrdude.bootloader.WDTCFG=0x00
 # tools.avrdude.bootloader.BODCFG=0b00000000
 # tools.avrdude.bootloader.OSCCFG=0b00000000
 # tools.avrdude.bootloader.PINCFG=0b00000011
 # tools.avrdude.bootloader.HWMONCFG=0x00
 # tools.avrdude.bootloader.SYSCFG0=0b11111011
 # tools.avrdude.bootloader.SYSCFG1=0b00001111
-tools.avrdude.bootloader.CODESIZE=0x00
+# tools.avrdude.bootloader.CODESIZE=0x00
 # tools.avrdude.bootloader.BOOTSIZE=0x00
 tools.avrdude.bootloader.fuses=-U fuses:w:{bootloader.WDTCFG},{bootloader.BODCFG},{bootloader.OSCCFG},{bootloader.PINCFG},{bootloader.HWMONCFG},{bootloader.SYSCFG0},{bootloader.SYSCFG1},{bootloader.CODESIZE},{bootloader.BOOTSIZE}:m
 tools.avrdude.bootloader.params.quiet=-q -q

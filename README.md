@@ -451,92 +451,96 @@ __Curiosity Nano AVR64DU32__ の場合、デバッグポート側が `SerialDBG`
 
 ## 更新履歴
 
-- 0.4.12 (26/11/14)
-  - (board) 構成不良を修正
-  - (lib) 一部関数の属性変更
-  - (lib) USB/Utils 追加
-  - (lib) USB/CDC 修正
-  - (bootloader) v3.74 に改訂
-  - (euboot) v3.72.51 に改訂
+0.4.13 (26/12/07)
+- (board) 一部の MENU FUSEが bootloaderに反映されない問題
+- (euboot) v3.72.52 に改訂
 
-- 0.4.11 (26/10/22)
-  - (board) 構成不良を修正
-  - (lib) USB/CDC 修正
+0.4.12 (26/11/14)
+- (board) 構成不良を修正
+- (lib) 一部関数の属性変更
+- (lib) USB/Utils 追加
+- (lib) USB/CDC 修正
+- (bootloader) v3.74 に改訂
+- (euboot) v3.72.51 に改訂
 
-- 0.4.10 (26/09/17)
-  - (core) 機能追加: `api/CVT.h`
-  - (board) IDE2.x 修正
-  - (variants) Refactoring
+0.4.11 (26/10/22)
+- (board) 構成不良を修正
+- (lib) USB/CDC 修正
 
-- 0.4.9 (26/09/07)
-  - `boards.txt`と`platform.txt`の改修（FUSE周り）
+0.4.10 (26/09/17)
+- (core) 機能追加: `api/CVT.h`
+- (board) IDE2.x 修正
+- (variants) Refactoring
 
-- 0.4.8 (26/09/01)
-  - `boards.txt`に`Curiosity Nano`プリセットカテゴリを新設
-  - Microchip.AVR8-atpack を`20260817` に更新
-  - (lib) サンプルスケッチ修正
+0.4.9 (26/09/07)
+- `boards.txt`と`platform.txt`の改修（FUSE周り）
 
-- 0.4.7 (26/08/20)
-  - `euboot`を 3.72.50 に更新
-  - `boards.txt` の若干の修正
-  - (lib) 新規サンプルスケッチの追加
+0.4.8 (26/09/01)
+- `boards.txt`に`Curiosity Nano`プリセットカテゴリを新設
+- Microchip.AVR8-atpack を`20260817` に更新
+- (lib) サンプルスケッチ修正
 
-- 0.4.6 (26/08/20)
-  - `AVRXX_noloader...upload.maximum_size`のミスを修正
-  - (MicroAPI) `pinBitmask` マクロを追加
+0.4.7 (26/08/20)
+- `euboot`を 3.72.50 に更新
+- `boards.txt` の若干の修正
+- (lib) 新規サンプルスケッチの追加
 
-- 0.4.5 (26/08/10)
-  - (core) 使用者定義設定（`usrdef.h`）に対応
+0.4.6 (26/08/20)
+- `AVRXX_noloader...upload.maximum_size`のミスを修正
+- (MicroAPI) `pinBitmask` マクロを追加
 
-- 0.4.4 (26/08/05)
-  - __AVR32SD14/20/28/32__ に対応
-  - __AVR-DU/SD__ の選択可能`F_CPU`を一部制限
-  - Microchip.AVR8-atpack を`20260522` に更新
+0.4.5 (26/08/10)
+- (core) 使用者定義設定（`usrdef.h`）に対応
 
-- 0.4.3 (26/07/30)
-  - __AVR32LA14/20/28/32__ に対応
-  - AVRDUDEを`8.2-avrdude`に更新
-  - メニューからBODとUPDI関係を非表示に変更（`.fuse`ファイルでの設定を推奨）
-  - カスタムリンカスクリプトを`variants`へ移動
+0.4.4 (26/08/05)
+- __AVR32SD14/20/28/32__ に対応
+- __AVR-DU/SD__ の選択可能`F_CPU`を一部制限
+- Microchip.AVR8-atpack を`20260522` に更新
 
-- 0.4.2 (26/07/12)
-  - `MacroMicroAPI_core` と `MacroMicroAPI_lib` の更新に追従
+0.4.3 (26/07/30)
+- __AVR32LA14/20/28/32__ に対応
+- AVRDUDEを`8.2-avrdude`に更新
+- メニューからBODとUPDI関係を非表示に変更（`.fuse`ファイルでの設定を推奨）
+- カスタムリンカスクリプトを`variants`へ移動
 
-- 0.4.1 (26/07/09)
-  - `euboot@3.72.49`アップデート
-  - *AVR DU with USB Bootloader* で実験的な自動リセット付きスケッチアップロードに対応（Arduino Leonard/Pro Micro/Every Nano と同様の挙動）
+0.4.2 (26/07/12)
+- `MacroMicroAPI_core` と `MacroMicroAPI_lib` の更新に追従
 
-- 0.4.0 (26/07/05)
-  - toolchainを`avr8-gcc/7.3.0-avr8-gnu-toolchain`に変更
-    - [Microchip社の公開版](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers)(atpackを含まない)を直接利用する
-    - ただしWindows版のZipファイルには不具合（Javaで展開できない等）があったため、[https://askn37.github.io/](https://askn37.github.io/)から正常修正版を取得する。
-  - atpack を `tools` アーカイブに分離変更
-    - Microchip社の公開版はそのままでは Arduino IDEで扱えないため、[https://askn37.github.io/](https://askn37.github.io/)から修正版を取得する
-    - 現時点では AVR_Lx/Sx ファミリには対応していない。特に AVR_Sx用の gcc/dev パッケージは準備されていない。（XC8が必要）
-  - AVRDUDEを`8.1-avrdude`に変更
-    - [avrdudesの公開版](https://github.com/avrdudes/avrdude/releases)を直接利用する
-    - Apple社のライセンス制限に基づき、Apple Silicon 用 amr64-darwin 版は存在せず、Rosetta 2 トランスレータを使用する。必要なら MacPorts や Homebrew から入手した実行ファイルと手動で置換する必要がある。
-  - リンカスクリプトを gcc15 準拠に更新
-  - bootloadersの修正と `hex`ファイルの増備、`bin`ファイル配布廃止
-    - 計6種類の *Curiocity Nano* にも対応する
+0.4.1 (26/07/09)
+- `euboot@3.72.49`アップデート
+- *AVR DU with USB Bootloader* で実験的な自動リセット付きスケッチアップロードに対応（Arduino Leonard/Pro Micro/Every Nano と同様の挙動）
 
-- 0.3.0 (24/11/06)
-  - AVRDUDEを`8.0-arduino.1`に更新
-  - toolchainを`7.3.0-avr8-gnu-toolchain-241029`に更新
+0.4.0 (26/07/05)
+- toolchainを`avr8-gcc/7.3.0-avr8-gnu-toolchain`に変更
+  - [Microchip社の公開版](https://www.microchip.com/en-us/tools-resources/develop/microchip-studio/gcc-compilers)(atpackを含まない)を直接利用する
+  - ただしWindows版のZipファイルには不具合（Javaで展開できない等）があったため、[https://askn37.github.io/](https://askn37.github.io/)から正常修正版を取得する。
+- atpack を `tools` アーカイブに分離変更
+  - Microchip社の公開版はそのままでは Arduino IDEで扱えないため、[https://askn37.github.io/](https://askn37.github.io/)から修正版を取得する
+  - 現時点では AVR_Lx/Sx ファミリには対応していない。特に AVR_Sx用の gcc/dev パッケージは準備されていない。（XC8が必要）
+- AVRDUDEを`8.1-avrdude`に変更
+  - [avrdudesの公開版](https://github.com/avrdudes/avrdude/releases)を直接利用する
+  - Apple社のライセンス制限に基づき、Apple Silicon 用 amr64-darwin 版は存在せず、Rosetta 2 トランスレータを使用する。必要なら MacPorts や Homebrew から入手した実行ファイルと手動で置換する必要がある。
+- リンカスクリプトを gcc15 準拠に更新
+- bootloadersの修正と `hex`ファイルの増備、`bin`ファイル配布廃止
+  - 計6種類の *Curiocity Nano* にも対応する
 
-- 0.2.14 (24/06/27)
-  - 各ファイルの MITライセンスリンク対応
-  - libraries から、TPI4AVR, UPDI4AVR submodule を除去（非標準化）
-  - __AVR-DU系列専用__ USB周辺機能に暫定対応
-    - `<SerialUSB.h>` 基本的な USB-SERIAL通信クラス
-    - `<USB/USB_CDC.h>` 上記の下位実装（USB-CDC）
-  - EEPROM(.eep)、BOOTROW(.brow)、USERROW(.urow)、FUSE(.fuse) ファイルメニューを追加
+0.3.0 (24/11/06)
+- AVRDUDEを`8.0-arduino.1`に更新
+- toolchainを`7.3.0-avr8-gnu-toolchain-241029`に更新
 
-- 0.2.13 (24/05/12)
-  - `7.3.0-avr8-gnu-toolchain-240510`に更新。
-    - __AVR16DU14/20/28/32__、__AVR32DU14/20/28/32__ 対応を追加。
+0.2.14 (24/06/27)
+- 各ファイルの MITライセンスリンク対応
+- libraries から、TPI4AVR, UPDI4AVR submodule を除去（非標準化）
+- __AVR-DU系列専用__ USB周辺機能に暫定対応
+  - `<SerialUSB.h>` 基本的な USB-SERIAL通信クラス
+  - `<USB/USB_CDC.h>` 上記の下位実装（USB-CDC）
+- EEPROM(.eep)、BOOTROW(.brow)、USERROW(.urow)、FUSE(.fuse) ファイルメニューを追加
 
-  *これ以下は公開終了*
+0.2.13 (24/05/12)
+- `7.3.0-avr8-gnu-toolchain-240510`に更新。
+  - __AVR16DU14/20/28/32__、__AVR32DU14/20/28/32__ 対応を追加。
+
+*これ以下は公開終了*
 
 ## 許諾
 
